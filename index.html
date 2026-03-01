@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GrizzlyShop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            overflow: hidden;
+            background: linear-gradient(-45deg, #1f1c2c, #928dab, #0f2027, #2c5364);
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            text-align: center;
+            padding: 60px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 0 50px rgba(0,0,0,0.6);
+            max-width: 500px;
+            width: 90%;
+            animation: fadeIn 1.5s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 50px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            margin-bottom: 45px;
+            opacity: 0.9;
+        }
+
+        .buy-btn {
+            display: inline-block;
+            padding: 18px 45px;
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            border-radius: 14px;
+            background: linear-gradient(45deg, #ff512f, #dd2476);
+            transition: 0.3s ease;
+            box-shadow: 0 10px 25px rgba(221,36,118,0.4);
+        }
+
+        .buy-btn:hover {
+            transform: translateY(-5px) scale(1.07);
+            box-shadow: 0 15px 40px rgba(221,36,118,0.8);
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 14px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1><b>GrizzlyShop</b></h1>
+    <div class="subtitle">Покупка виртуальной валюты и подписок</div>
+
+    <a class="buy-btn" href="https://t.me/GrizzlyPay_bot" target="_blank">
+        Купить здесь — Купить
+    </a>
+
+    <div class="footer">
+        © 2026 GrizzlyShop
+    </div>
+</div>
+
+</body>
+</html>
